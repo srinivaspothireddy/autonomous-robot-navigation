@@ -7267,11 +7267,12 @@ final public repository release.
 | GitHub research artifact verification | Completed — 51 research artifacts |
 | GitHub academic citation functionality | Completed — APA and BibTeX |
 | GitHub topics and About configuration | Completed |
-| GitHub repository and security configuration | Completed |
-| Final release readiness verification | In progress |
-| Repository cleanup and publication | In progress |
-| Public GitHub repository publication | Pending |
-| Official research software release | Planned — v1.0.0 |
+| Original dataset archive notice verification | Completed |
+| GitHub repository creation | Completed |
+| Final release readiness verification | Completed |
+| Repository cleanup and publication | Completed |
+| Public GitHub repository publication | Completed |
+| Official research software release | v1.0.0 — December 12, 2026 |
 | AAAI-format research paper | In progress |
 | Research paper publication and archival | Planned |
 | Physical robotics integration | Future research |
