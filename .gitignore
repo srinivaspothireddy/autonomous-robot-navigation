@@ -1,0 +1,163 @@
+# ============================================================
+# Autonomous Robot Navigation
+# Git Ignore Configuration
+# ============================================================
+
+
+# ------------------------------------------------------------
+# Python bytecode and cache files
+# ------------------------------------------------------------
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# ------------------------------------------------------------
+# Python virtual environments
+# ------------------------------------------------------------
+
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+
+# ------------------------------------------------------------
+# Python testing and coverage artifacts
+# ------------------------------------------------------------
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+
+# ------------------------------------------------------------
+# Python development tool caches
+# ------------------------------------------------------------
+
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.ipynb_checkpoints/
+
+
+# ------------------------------------------------------------
+# Python packaging and build artifacts
+# ------------------------------------------------------------
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+
+# ------------------------------------------------------------
+# IDE and editor configuration
+# ------------------------------------------------------------
+
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+
+# ------------------------------------------------------------
+# Operating system-generated files
+# ------------------------------------------------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+
+# ------------------------------------------------------------
+# Local environment variables and credentials
+# ------------------------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+
+
+# ------------------------------------------------------------
+# Temporary files and backups
+# ------------------------------------------------------------
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.log
+*~
+
+main_backup.py
+
+
+# ------------------------------------------------------------
+# Smoke-test experimental artifacts
+# ------------------------------------------------------------
+
+results/metrics/smoke_*.csv
+results/plots/smoke/
+
+
+# ------------------------------------------------------------
+# External benchmark datasets
+# Moving AI Lab - Open Data Commons Attribution License
+#
+# Include only the benchmark maps and scenarios evaluated
+# in the current research.
+# Retain all other datasets locally for future research.
+# ------------------------------------------------------------
+
+# Exclude all downloaded benchmark map files
+datasets/maps/random/random-map/*
+
+# Include evaluated maps - 10% obstacle density
+!datasets/maps/random/random-map/random512-10-[012].map
+
+# Include evaluated maps - 20% obstacle density
+!datasets/maps/random/random-map/random512-20-[012].map
+
+# Include evaluated maps - 30% obstacle density
+!datasets/maps/random/random-map/random512-30-[012].map
+
+
+# Exclude all downloaded benchmark scenario files
+datasets/maps/random/random-scen/*
+
+# Include evaluated scenarios - 10% obstacle density
+!datasets/maps/random/random-scen/random512-10-[012].map.scen
+
+# Include evaluated scenarios - 20% obstacle density
+!datasets/maps/random/random-scen/random512-20-[012].map.scen
+
+# Include evaluated scenarios - 30% obstacle density
+!datasets/maps/random/random-scen/random512-30-[012].map.scen
+
+
+
+# ------------------------------------------------------------
+# Research artifacts intentionally retained
+# ------------------------------------------------------------
+
+# Full experimental CSV results
+# Static research visualizations
+# Navigation GIF animations
+# Algorithm implementations
+# Automated correctness tests
+# Research documentation
+# requirements.txt
+# README.md

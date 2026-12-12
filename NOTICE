@@ -1,0 +1,75 @@
+Autonomous Robot Navigation in Partially Unknown Environments
+A Comparative Study of Repeated A*, D* Lite, and Adaptive A* Algorithms
+
+Copyright 2026 Srinivas Chakravarthy Pothireddy
+
+Developed as a graduate academic research project.
+
+CS5100 - Foundations of Artificial Intelligence
+Khoury College of Computer Sciences
+Northeastern University
+Boston, Massachusetts, United States
+Fall 2026
+
+The original software implementation is licensed under
+the Apache License, Version 2.0.
+
+FOUNDATIONAL RESEARCH ATTRIBUTION
+--------------------------------
+
+This project implements established search algorithms
+based on the following research publications:
+
+1. Hart, P. E., Nilsson, N. J., and Raphael, B. (1968).
+   A Formal Basis for the Heuristic Determination
+   of Minimum Cost Paths.
+
+2. Koenig, S., and Likhachev, M. (2002).
+   D* Lite.
+
+3. Koenig, S., and Likhachev, M. (2005).
+   Adaptive A*.
+
+EXTERNAL BENCHMARK DATASET ATTRIBUTION
+-------------------------------------
+
+This project contains information from the Moving AI
+Grid-Based Pathfinding Benchmarks, made available
+under the Open Data Commons Attribution License.
+
+Original contributor:
+Nathan R. Sturtevant / HOG2
+
+Dataset source:
+https://www.movingai.com/benchmarks/grids.html
+
+Dataset license:
+https://opendatacommons.org/licenses/by/1-0/
+
+Academic reference:
+
+Sturtevant, N. R. (2012).
+Benchmarks for Grid-Based Pathfinding.
+IEEE Transactions on Computational Intelligence
+and AI in Games, 4(2), 144-148.
+
+https://doi.org/10.1109/TCIAIG.2012.2197681
+
+Additional dataset attribution and licensing information
+is available in datasets/DATASET_LICENSE.md.
+
+THIRD-PARTY SOFTWARE
+--------------------
+
+Third-party software dependencies remain subject
+to their respective licenses.
+
+ACADEMIC DISCLAIMER
+-------------------
+
+This project is an independent graduate academic
+research implementation.
+
+It does not imply official endorsement by Northeastern
+University, the Khoury College of Computer Sciences,
+the course instructor, or the original algorithm authors.

@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+
+message: "If you use this software or research framework in your work, please cite this project and the corresponding foundational algorithm publications."
+
+title: "Autonomous Robot Navigation in Partially Unknown Environments: A Comparative Study of Repeated A*, D* Lite, and Adaptive A* Algorithms"
+
+type: software
+
+repository-code: "https://github.com/srinivaspothireddy/autonomous-robot-navigation"
+url: "https://github.com/srinivaspothireddy/autonomous-robot-navigation"
+
+authors:
+  - family-names: "Pothireddy"
+    given-names: "Srinivas Chakravarthy"
+    affiliation: "Khoury College of Computer Sciences, Northeastern University, Boston, Massachusetts, USA"
+
+abstract: >-
+  This research project presents a comparative evaluation
+  of Repeated A*, D* Lite, and Adaptive A* algorithms for
+  autonomous robot navigation in partially unknown
+  environments. The framework evaluates computational
+  efficiency, replanning performance, navigation quality,
+  scalability, and the influence of local sensing radius
+  using synthetic grid environments and external Moving AI
+  Random512 benchmark datasets. The experimental evaluation
+  comprises 240 benchmark configurations, 2160 recorded
+  algorithm executions, and 720 aggregated result records.
+  The project includes algorithm implementations, an
+  autonomous navigation simulator, automated correctness
+  tests, reproducible benchmark experiments, experimental
+  analysis, research visualizations, and navigation
+  animations.
+
+keywords:
+  - Artificial Intelligence
+  - Robotics
+  - Autonomous Navigation
+  - Autonomous Systems
+  - Physical AI
+  - Heuristic Search
+  - Incremental Search
+  - Path Planning
+  - Motion Planning
+  - Replanning
+  - Repeated A Star
+  - D Star Lite
+  - Adaptive A Star
+  - Partially Unknown Environments
+  - Occupancy Grid
+  - Moving AI Benchmark
+  - Experimental Evaluation
+  - Reproducible Research
+
+license: Apache-2.0

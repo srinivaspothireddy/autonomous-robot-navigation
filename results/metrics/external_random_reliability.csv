@@ -1,0 +1,4 @@
+algorithm,total_problems,successful_problems,reachable_problems,success_rate_pct,reachable_success_rate_pct
+Adaptive A*,45,45,45,100.0,100.0
+D* Lite,45,45,45,100.0,100.0
+Repeated A*,45,45,45,100.0,100.0
