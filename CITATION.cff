@@ -6,6 +6,9 @@ title: "Autonomous Robot Navigation in Partially Unknown Environments: A Compara
 
 type: software
 
+version: "1.0.0"
+date-released: "2026-12-12"
+
 repository-code: "https://github.com/srinivaspothireddy/autonomous-robot-navigation"
 url: "https://github.com/srinivaspothireddy/autonomous-robot-navigation"
 
